@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Weather App</h1>
+    <p class="subtitle">Search any city to see current weather and a 5-day forecast</p>
+
+    <form id="search-form" class="search">
+      <input id="city-input" type="text" placeholder="Enter city name (e.g. Chennai)" autocomplete="off" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="loading" class="status hidden"><div class="spinner"></div><span>Loading weather...</span></div>
+    <div id="error" class="status error hidden" role="alert"></div>
+
+    <section id="result" class="hidden">
+      <div class="current">
+        <h2 id="place"></h2>
+        <div class="temp-row">
+          <span id="icon" class="icon"></span>
+          <span id="temp" class="temp"></span>
+        </div>
+        <p id="condition"></p>
+        <div class="details">
+          <div><span>Feels like</span><strong id="feels"></strong></div>
+          <div><span>Humidity</span><strong id="humidity"></strong></div>
+          <div><span>Wind</span><strong id="wind"></strong></div>
+        </div>
+      </div>
+      <h3>5-Day Forecast</h3>
+      <div id="forecast" class="forecast"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
